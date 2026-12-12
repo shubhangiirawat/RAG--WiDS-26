@@ -25,7 +25,7 @@ Each mentee is required to submit their work every week using **Git and GitHub w
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/shubhangjirawat/RAG--WiDS-26.git
+git clone https://github.com/shubhangirawat/RAG--WiDS-26.git
 cd RAG--WiDS-26
 ```
 
