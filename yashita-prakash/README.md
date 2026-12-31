@@ -3,7 +3,7 @@
 - **Name:** Yashita Prakash
 - **Roll Number:** 26B2298
 
-> **Status:** This README covers **Week 1 only**. It will be updated as the later weeks of the project are completed.
+> **Status:** This README covers **Week 1 and Week 2**. It will be updated as the later weeks of the project are completed.
 
 ## Week 1: Python, NumPy and Basics of LLMs
 
@@ -31,3 +31,29 @@ Notebook: [Week1-Assignment.ipynb](week-1/Week1-Assignment.ipynb)
 - **Determinant of 0:** The determinants of A and B came out as 0, which looked like a mistake. It is correct, because column 1 + column 3 = 2 × column 2 in both matrices.
 - **Extra feedback entries:** Adding more entries makes the combined matrix non-square, so it has no determinant. A check was added so that the code does not crash.
 - **Git and GitHub:** Setting up Git, a separate branch and the required folder structure for the first time.
+
+## Week 2: Retrieval-Augmented Generation (RAG)
+
+Notebook: [Week2-Assignment.ipynb](week-2/Week2-Assignment.ipynb)
+
+### Assignment Details
+
+- **Exercise 1:** Cleaned two documents and split them into chunks of 12 words with an overlap of 3 words, with a check for invalid values.
+- **Exercise 2:** Calculated cosine similarity step by step, then wrote a function to rank three texts against a query.
+- **Exercise 3:** A mini retrieval system that scores five chunks, picks the top 2 and joins them into a context for the LLM.
+- **Exercise 4:** A RAG prompt, a check of whether three sample answers are grounded, and short answers on hallucination.
+- **Exercise 5:** Written answers on hybrid search, reranking, contextual retrieval and how to measure retrieval quality.
+
+### Key Learnings (Week 2)
+
+- The steps of a RAG pipeline: loading, chunking, embeddings, vector store, retrieval and generation.
+- Why chunks overlap, and how chunk size affects the results.
+- How cosine similarity compares the direction of two vectors to find similar texts.
+- Why a RAG answer is only as good as the chunks that are retrieved.
+- How keyword search, reranking and contextual retrieval can improve the results.
+
+### Challenges Faced (Week 2)
+
+- **Extra last chunk:** A simple loop created a last chunk with only repeated words. Stopping once the last word is reached solved this.
+- **Unexpected search result:** The registration desk chunk came in the top 2 for a question about the auditorium. The code was correct; it came from the sample vectors given. It showed that a high score does not always mean a useful chunk.
+- **Zero vectors:** Cosine similarity would divide by zero for a zero vector, so a check was added to return 0.
